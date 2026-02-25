@@ -1,0 +1,264 @@
+/* LOGIN FONT */
+@font-face {
+    font-family: 'Kingthings Petrock';
+    src: url('./assets/fonts/KingthingsPetrock.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Kingthings Petrock';
+    src: url('./assets/fonts/KingthingsPetrockLight.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+/* LOGIN */
+
+.bg-red {
+    /* background-color: #621704; */
+    background-color: black;
+    background-color: #FEB612;
+}
+
+.bg-orange {
+    /* background-color: #9A2D0C; */
+    background-color: #621704;
+}
+
+
+.font_obl {
+    font-family: 'Kingthings Petrock';
+}
+
+.bottone {
+    background-color: #621704;
+    border-color: #621704;
+    color: #FEB612;
+    font-weight: bold;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.input {
+    background-color: #f6bd37;
+    border-color: #621704ab;
+}
+
+.fs-66 {
+    font-size: 30px;
+    color: #621704;
+}
+
+.c-red {
+    color: #621704;
+}
+
+.bg-gradiente-login {
+    background: linear-gradient(to top, #621704, #f6bd37);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/* REGISTER  */
+
+.bg-blue {
+    background-color: #76A0C4;
+}
+
+.bg-pink {
+    background-color: #F7C2B7;
+}
+
+.bg-gradiente {
+    background: linear-gradient(to bottom, #76A0C4, #F7C2B7);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.c-blue {
+    color: #0c3e69;
+}
+
+.input-r {
+    background-color: #76A0C4;
+}
+
+.bottone-r {
+    background-color: #0c3e69;
+    border-color: #0c3e69;
+    color: #f4ac9e;
+    font-weight: bold;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+@media (min-width: 768px) {
+    .w-md-50 {
+        width: 50% !important;
+    }
+}
+
+/* LOGO */
+
+.w-pers {
+    width: 140px;
+}
+
+.w-pers2 {
+    width: 100px;
+}
+
+/* GENERICHE */
+
+.bg-dark2 {
+    background-color: #371eb6 !important;
+}
+
+.c-lblue {
+    color: #07D6F7;
+}
+
+.border-blue {
+    border-color: #07D6F7 !important;
+}
+
+.border-ice {
+    border-color: #E0FFFF !important;
+}
+
+.nav-shadow {
+    box-shadow: 0 6px 20px #07D6F7;
+    /* box-shadow: 0 6px 20px #E0FFFF; */
+}
+
+.footer-shadow {
+    box-shadow: 0 -4px 12px #07D6F7;
+}
+
+.sfondo {
+    background-image: url("./assets/background.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* CARD */
+
+.game-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.game-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    /* aumenta a 0.7 se serve */
+    z-index: 1;
+}
+
+.game-card .card-img-overlay {
+    position: absolute;
+    z-index: 2;
+}
+
+.game-card img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-custom {
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.921);
+    /* border-color: #07D6F7; */
+    border-color: #E0FFFF;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px #07D6F7;
+    /* box-shadow: 0 12px 20px #E0FFFF; */
+}
+
+.c-textcard {
+    color: #E0FFFF;
+}
+
+#basic-nav-dropdown {
+    color: #E0FFFF !important;
+    background-color: #371eb6 !important;
+}
+
+.dropdown-menu {
+    background-color: #371eb6 !important;
+}
+
+/* GAMEPAGE */
+
+.truncate-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.btn-search{
+    background-color: #E0FFFF;
+    color: #371eb6;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.btn-search:hover{
+    border-color: #E0FFFF;
+    color: #E0FFFF;
+}
+
+.input-search{
+    border-radius: 5px;
+    font-size: 20px;
+    border-color: #E0FFFF !important;
+}
+
+.input-search::placeholder{
+    color: #E0FFFF;
+}
+
+.bg-gradiente-update {
+    background: linear-gradient(to bottom, #07d7f781, #371eb68c);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.c-ice{
+    color: #E0FFFF;
+}
+
+.bg-ice{
+    background-color: #c4e0e7;
+}
+
+.input-update {
+    background-color: #c4e0e7;
+    border-color: #371eb6;
+}
+
+.bottone-update {
+    background-color: #371eb6;
+    border-color: #c4e0e7;
+    color: #c4e0e7;
+    font-weight: bold;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.bottone-update:hover{
+    background-color: #c4e0e7;
+    border-color: #371eb6;
+    color: #371eb6;
+}
